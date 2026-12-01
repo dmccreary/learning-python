@@ -1,9 +1,9 @@
 ---
 title: Fractal Tree Explorer
 description: Drag branch angle, depth, and shrink sliders and watch a recursive tree redraw instantly, with each recursion level tinted its own color.
-image: /sims/fractal-tree-explorer/fractal-tree-explorer.png
-og:image: /sims/fractal-tree-explorer/fractal-tree-explorer.png
-twitter:image: /sims/fractal-tree-explorer/fractal-tree-explorer.png
+image: sims/fractal-tree-explorer/fractal-tree-explorer.png
+og:image: sims/fractal-tree-explorer/fractal-tree-explorer.png
+twitter:image: sims/fractal-tree-explorer/fractal-tree-explorer.png
 social:
    cards: false
 quality_score: 93

@@ -1,9 +1,9 @@
 ---
 title: For-Loop Stepper
 description: Step through a Python for loop one statement at a time - watch the loop variable change, the arrow jump back to the top, and a turtle draw one square side per trip.
-image: /sims/for-loop-stepper/for-loop-stepper.png
-og:image: /sims/for-loop-stepper/for-loop-stepper.png
-twitter:image: /sims/for-loop-stepper/for-loop-stepper.png
+image: sims/for-loop-stepper/for-loop-stepper.png
+og:image: sims/for-loop-stepper/for-loop-stepper.png
+twitter:image: sims/for-loop-stepper/for-loop-stepper.png
 social:
    cards: false
 quality_score: 93

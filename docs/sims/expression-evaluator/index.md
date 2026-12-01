@@ -1,9 +1,9 @@
 ---
 title: Expression Evaluator
 description: Watch a Python arithmetic expression collapse one operation at a time in the exact order Python evaluates it, guided by a precedence ladder.
-image: /sims/expression-evaluator/expression-evaluator.png
-og:image: /sims/expression-evaluator/expression-evaluator.png
-twitter:image: /sims/expression-evaluator/expression-evaluator.png
+image: sims/expression-evaluator/expression-evaluator.png
+og:image: sims/expression-evaluator/expression-evaluator.png
+twitter:image: sims/expression-evaluator/expression-evaluator.png
 social:
    cards: false
 quality_score: 93

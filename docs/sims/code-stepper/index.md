@@ -1,9 +1,9 @@
 ---
 title: Code Stepper
 description: Step through a short Python program one line at a time, watching the interpreter's execution arrow move top to bottom and output appear line by line.
-image: /sims/code-stepper/code-stepper.png
-og:image: /sims/code-stepper/code-stepper.png
-twitter:image: /sims/code-stepper/code-stepper.png
+image: sims/code-stepper/code-stepper.png
+og:image: sims/code-stepper/code-stepper.png
+twitter:image: sims/code-stepper/code-stepper.png
 social:
    cards: false
 quality_score: 93

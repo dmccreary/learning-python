@@ -2,6 +2,8 @@
 title: "Learning Python"
 description: "An interactive intelligent textbook for learning Python using inline coding guided by a friendly mascot"
 image: img/cover.png
+social:
+   cards: false
 ---
 # Learning Python
 ![](./img/cover.png)

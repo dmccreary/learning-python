@@ -1,9 +1,9 @@
 ---
 title: RGB Color Mixer
 description: Mix red, green, and blue with sliders, read the live hex code with the changing digits highlighted, and beat match-the-color challenges.
-image: /sims/rgb-color-mixer/rgb-color-mixer.png
-og:image: /sims/rgb-color-mixer/rgb-color-mixer.png
-twitter:image: /sims/rgb-color-mixer/rgb-color-mixer.png
+image: sims/rgb-color-mixer/rgb-color-mixer.png
+og:image: sims/rgb-color-mixer/rgb-color-mixer.png
+twitter:image: sims/rgb-color-mixer/rgb-color-mixer.png
 social:
    cards: false
 quality_score: 93

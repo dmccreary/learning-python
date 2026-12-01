@@ -1,9 +1,9 @@
 ---
 title: Turtle State Inspector
 description: Step through turtle commands while a live dashboard shows the turtle's hidden state - x, y position, heading compass, pen up/down, and pen color.
-image: /sims/turtle-state-inspector/turtle-state-inspector.png
-og:image: /sims/turtle-state-inspector/turtle-state-inspector.png
-twitter:image: /sims/turtle-state-inspector/turtle-state-inspector.png
+image: sims/turtle-state-inspector/turtle-state-inspector.png
+og:image: sims/turtle-state-inspector/turtle-state-inspector.png
+twitter:image: sims/turtle-state-inspector/turtle-state-inspector.png
 social:
    cards: false
 quality_score: 93

@@ -1,9 +1,9 @@
 ---
 title: Unit Circle Degrees and Radians
 description: Drag a point around the unit circle and read the angle in degrees, radians, and multiples of pi, with sin and cos projection lines and a rotating turtle.
-image: /sims/unit-circle-radians/unit-circle-radians.png
-og:image: /sims/unit-circle-radians/unit-circle-radians.png
-twitter:image: /sims/unit-circle-radians/unit-circle-radians.png
+image: sims/unit-circle-radians/unit-circle-radians.png
+og:image: sims/unit-circle-radians/unit-circle-radians.png
+twitter:image: sims/unit-circle-radians/unit-circle-radians.png
 social:
    cards: false
 quality_score: 93

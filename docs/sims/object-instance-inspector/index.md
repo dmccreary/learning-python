@@ -1,9 +1,9 @@
 ---
 title: Object Instance Inspector
 description: Step through Dog constructions and method calls, watching instance cards get their own attributes while a glowing self arrow shows which card each method works on.
-image: /sims/object-instance-inspector/object-instance-inspector.png
-og:image: /sims/object-instance-inspector/object-instance-inspector.png
-twitter:image: /sims/object-instance-inspector/object-instance-inspector.png
+image: sims/object-instance-inspector/object-instance-inspector.png
+og:image: sims/object-instance-inspector/object-instance-inspector.png
+twitter:image: sims/object-instance-inspector/object-instance-inspector.png
 social:
    cards: false
 quality_score: 93

@@ -1,9 +1,9 @@
 ---
 title: Recursion Call Stack
 description: Step factorial(4) and watch stack frames pile up to the gold base case, then unwind as each pending multiplication fills in.
-image: /sims/recursion-call-stack/recursion-call-stack.png
-og:image: /sims/recursion-call-stack/recursion-call-stack.png
-twitter:image: /sims/recursion-call-stack/recursion-call-stack.png
+image: sims/recursion-call-stack/recursion-call-stack.png
+og:image: sims/recursion-call-stack/recursion-call-stack.png
+twitter:image: sims/recursion-call-stack/recursion-call-stack.png
 social:
    cards: false
 quality_score: 93

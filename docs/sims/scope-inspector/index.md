@@ -1,9 +1,9 @@
 ---
 title: Scope Inspector
 description: Step through a program with global and local variables, watching scope rooms appear and vanish and name lookups probe local first, then global.
-image: /sims/scope-inspector/scope-inspector.png
-og:image: /sims/scope-inspector/scope-inspector.png
-twitter:image: /sims/scope-inspector/scope-inspector.png
+image: sims/scope-inspector/scope-inspector.png
+og:image: sims/scope-inspector/scope-inspector.png
+twitter:image: sims/scope-inspector/scope-inspector.png
 social:
    cards: false
 quality_score: 93

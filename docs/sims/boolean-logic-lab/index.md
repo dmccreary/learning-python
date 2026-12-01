@@ -1,9 +1,9 @@
 ---
 title: Boolean Logic Lab
 description: Set True/False inputs feeding and, or, and not, watch a result lamp, and see short-circuit evaluation gray out the operand Python never checks.
-image: /sims/boolean-logic-lab/boolean-logic-lab.png
-og:image: /sims/boolean-logic-lab/boolean-logic-lab.png
-twitter:image: /sims/boolean-logic-lab/boolean-logic-lab.png
+image: sims/boolean-logic-lab/boolean-logic-lab.png
+og:image: sims/boolean-logic-lab/boolean-logic-lab.png
+twitter:image: sims/boolean-logic-lab/boolean-logic-lab.png
 social:
    cards: false
 quality_score: 93

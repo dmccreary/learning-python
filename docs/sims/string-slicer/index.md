@@ -1,9 +1,9 @@
 ---
 title: String Slicer
 description: Drag slice handles over letter tiles to build Python index and slice expressions with live word[2:7] notation, negative indices, and challenges.
-image: /sims/string-slicer/string-slicer.png
-og:image: /sims/string-slicer/string-slicer.png
-twitter:image: /sims/string-slicer/string-slicer.png
+image: sims/string-slicer/string-slicer.png
+og:image: sims/string-slicer/string-slicer.png
+twitter:image: sims/string-slicer/string-slicer.png
 social:
    cards: false
 quality_score: 93

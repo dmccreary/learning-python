@@ -1,9 +1,9 @@
 ---
 title: Function Call Flow
 description: Trace a Python function call step by step - the argument binds to the parameter, the body computes, and the return value flows back to the call site.
-image: /sims/function-call-flow/function-call-flow.png
-og:image: /sims/function-call-flow/function-call-flow.png
-twitter:image: /sims/function-call-flow/function-call-flow.png
+image: sims/function-call-flow/function-call-flow.png
+og:image: sims/function-call-flow/function-call-flow.png
+twitter:image: sims/function-call-flow/function-call-flow.png
 social:
    cards: false
 quality_score: 93

@@ -1,9 +1,9 @@
 ---
 title: Sorting Algorithm Comparer
 description: Step bubble, selection, and insertion sort one comparison at a time, or race bubble vs insertion side by side with live operation counters.
-image: /sims/sorting-comparer/sorting-comparer.png
-og:image: /sims/sorting-comparer/sorting-comparer.png
-twitter:image: /sims/sorting-comparer/sorting-comparer.png
+image: sims/sorting-comparer/sorting-comparer.png
+og:image: sims/sorting-comparer/sorting-comparer.png
+twitter:image: sims/sorting-comparer/sorting-comparer.png
 social:
    cards: false
 quality_score: 93

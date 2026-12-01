@@ -1,9 +1,9 @@
 ---
 title: While-Loop Stepper
 description: Step a while loop through its check-condition, run-body rhythm with True/False verdicts stamped at every check - and safely experience an infinite loop.
-image: /sims/while-loop-stepper/while-loop-stepper.png
-og:image: /sims/while-loop-stepper/while-loop-stepper.png
-twitter:image: /sims/while-loop-stepper/while-loop-stepper.png
+image: sims/while-loop-stepper/while-loop-stepper.png
+og:image: sims/while-loop-stepper/while-loop-stepper.png
+twitter:image: sims/while-loop-stepper/while-loop-stepper.png
 social:
    cards: false
 quality_score: 93

@@ -1,9 +1,9 @@
 ---
 title: Variable Memory Model
 description: Step through a short Python script and watch labeled memory boxes get created, read, and replaced as each assignment runs.
-image: /sims/variable-memory-model/variable-memory-model.png
-og:image: /sims/variable-memory-model/variable-memory-model.png
-twitter:image: /sims/variable-memory-model/variable-memory-model.png
+image: sims/variable-memory-model/variable-memory-model.png
+og:image: sims/variable-memory-model/variable-memory-model.png
+twitter:image: sims/variable-memory-model/variable-memory-model.png
 social:
    cards: false
 quality_score: 93

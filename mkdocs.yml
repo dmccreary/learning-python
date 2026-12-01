@@ -9,7 +9,11 @@ edit_uri: 'blob/main/docs'
 # Files under docs/ to exclude from the built site.
 # Patterns are gitignore-style and relative to docs_dir.
 exclude_docs: |
-  img/cover-image-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
+  **/TODO.txt
+  sims/microsim-ideas.md
 
 nav:
   - Home: index.md
@@ -304,7 +308,12 @@ nav:
   - Advanced Python Examples:
     - Stock Ticker Analysis: advanced/stocks.md
     - MNIST Digit Prediction: advanced/mnist.md
-  
+    - Advanced Python Overview: advanced-python/01-intro.md
+    - Roll the Dice: advanced-python/02-roll-the-dice.md
+
+  - Intermediate Topics:
+    - Running Python in Docker: intermediate/01-docker-python.md
+
   - Trinket Labs (deprecated):
     - Introduction: trinket/00-introduction.md
     - Setting Up Trinket: trinket/01a-trinket-account.md
@@ -383,6 +392,7 @@ nav:
     - CodeMirror Editor Example: teachers-guide/code-mirror-example.md
     - Order of Concepts: teachers-guide/order-of-concepts.md
     - Comparing Textbooks: teachers-guide/comparing-textbooks.md
+    - Text-Only Skulpt Example: python-labs/text-only-example.md
     - Sample Prompts:
       - List of Prompts: teachers-guide/prompts/index.md
       - List Old Concepts: teachers-guide/prompts/01-list-old-concepts.md
@@ -390,6 +400,7 @@ nav:
       - Learning Graph: teachers-guide/prompts/03-learning-graph.md
       - Book Chapter Generator: teachers-guide/prompts/04-book-chapter-generator.md
       - Content Generation Strategy: teachers-guide/prompts/05-content-generation-strategy.md
+      - MicroSim Ideas: teachers-guide/prompts/06-microsim-ideas-given-to-fable-5.md
 
   - Glossary: glossary.md
   - FAQ: faq.md
@@ -398,17 +409,17 @@ nav:
   - Contact: contact.md
 
 
-# Hooks — runs local Python before/after page processing.
-# `plugins/social_override.py` injects og:image and twitter:image on pages
-# that declare `image:` in their frontmatter (e.g. docs/index.md).
-# This is the Cairo-free path to social-media previews.
+# Hooks — MkDocs-only guard (see hooks/mkdocs_serve_warning.py docstring).
+# Social-preview tags are now injected via theme/main.html (works on both
+# MkDocs and Zensical); the old plugins/social_override.py hook is retired.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Site configuration
 
 theme:
   name: material
+  variant: classic
   logo: img/mascot/welcome.png
   favicon: img/favicon.ico
   palette:

@@ -1,9 +1,9 @@
 ---
 title: Regex Match Lab
 description: Type a pattern, watch every match highlight live in the sample text, and read the pattern as plain-English chips.
-image: /sims/regex-match-lab/regex-match-lab.png
-og:image: /sims/regex-match-lab/regex-match-lab.png
-twitter:image: /sims/regex-match-lab/regex-match-lab.png
+image: sims/regex-match-lab/regex-match-lab.png
+og:image: sims/regex-match-lab/regex-match-lab.png
+twitter:image: sims/regex-match-lab/regex-match-lab.png
 social:
    cards: false
 quality_score: 95

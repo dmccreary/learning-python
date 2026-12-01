@@ -1,9 +1,9 @@
 ---
 title: Inheritance Explorer
 description: Click a method call and watch the lookup climb the class tree until a match highlights - overridden parent methods show as shadowed, and super() hops up explicitly.
-image: /sims/inheritance-explorer/inheritance-explorer.png
-og:image: /sims/inheritance-explorer/inheritance-explorer.png
-twitter:image: /sims/inheritance-explorer/inheritance-explorer.png
+image: sims/inheritance-explorer/inheritance-explorer.png
+og:image: sims/inheritance-explorer/inheritance-explorer.png
+twitter:image: sims/inheritance-explorer/inheritance-explorer.png
 social:
    cards: false
 quality_score: 95

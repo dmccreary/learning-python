@@ -1,9 +1,9 @@
 ---
 title: Set Operations Venn
 description: Type two sets, watch member chips land in the right Venn regions, and light up union, intersection, difference, and symmetric difference.
-image: /sims/set-operations-venn/set-operations-venn.png
-og:image: /sims/set-operations-venn/set-operations-venn.png
-twitter:image: /sims/set-operations-venn/set-operations-venn.png
+image: sims/set-operations-venn/set-operations-venn.png
+og:image: sims/set-operations-venn/set-operations-venn.png
+twitter:image: sims/set-operations-venn/set-operations-venn.png
 social:
    cards: false
 quality_score: 93

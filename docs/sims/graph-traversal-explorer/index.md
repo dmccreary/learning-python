@@ -1,9 +1,9 @@
 ---
 title: Graph Traversal Explorer
 description: Step BFS and DFS over the same graph, watching nodes light up in visit order while the live queue or stack that drives each algorithm is shown beside the graph.
-image: /sims/graph-traversal-explorer/graph-traversal-explorer.png
-og:image: /sims/graph-traversal-explorer/graph-traversal-explorer.png
-twitter:image: /sims/graph-traversal-explorer/graph-traversal-explorer.png
+image: sims/graph-traversal-explorer/graph-traversal-explorer.png
+og:image: sims/graph-traversal-explorer/graph-traversal-explorer.png
+twitter:image: sims/graph-traversal-explorer/graph-traversal-explorer.png
 social:
    cards: false
 quality_score: 95

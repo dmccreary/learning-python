@@ -1,9 +1,9 @@
 ---
 title: Stack and Queue Simulator
 description: Feed the same items into a stack of plates and a waiting line, then remove them and compare the LIFO and FIFO orders side by side.
-image: /sims/stack-queue-simulator/stack-queue-simulator.png
-og:image: /sims/stack-queue-simulator/stack-queue-simulator.png
-twitter:image: /sims/stack-queue-simulator/stack-queue-simulator.png
+image: sims/stack-queue-simulator/stack-queue-simulator.png
+og:image: sims/stack-queue-simulator/stack-queue-simulator.png
+twitter:image: sims/stack-queue-simulator/stack-queue-simulator.png
 social:
    cards: false
 quality_score: 93

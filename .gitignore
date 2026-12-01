@@ -2,6 +2,7 @@
 .vscode/*
 site
 .cache
+.ipynb_checkpoints
 secrets.py
 __pycache__
 ~$*

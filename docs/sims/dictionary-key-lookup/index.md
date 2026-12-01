@@ -1,9 +1,9 @@
 ---
 title: Dictionary Key Lookup
 description: Type a key and watch the matching drawer spring open - or hit a KeyError - then race a dictionary against a list to feel why dict lookup is one hop.
-image: /sims/dictionary-key-lookup/dictionary-key-lookup.png
-og:image: /sims/dictionary-key-lookup/dictionary-key-lookup.png
-twitter:image: /sims/dictionary-key-lookup/dictionary-key-lookup.png
+image: sims/dictionary-key-lookup/dictionary-key-lookup.png
+og:image: sims/dictionary-key-lookup/dictionary-key-lookup.png
+twitter:image: sims/dictionary-key-lookup/dictionary-key-lookup.png
 social:
    cards: false
 quality_score: 93

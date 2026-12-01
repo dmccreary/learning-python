@@ -1,9 +1,9 @@
 ---
 title: JSON to Python Type Mapper
 description: Edit JSON on the left and watch the Python objects it becomes on the right, with true/True, null/None, and every type pairing color-coded.
-image: /sims/json-python-mapper/json-python-mapper.png
-og:image: /sims/json-python-mapper/json-python-mapper.png
-twitter:image: /sims/json-python-mapper/json-python-mapper.png
+image: sims/json-python-mapper/json-python-mapper.png
+og:image: sims/json-python-mapper/json-python-mapper.png
+twitter:image: sims/json-python-mapper/json-python-mapper.png
 social:
    cards: false
 quality_score: 95

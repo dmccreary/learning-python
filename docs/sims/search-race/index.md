@@ -1,9 +1,9 @@
 ---
 title: Search Race
 description: Pick a target and step linear and binary search side by side - linear plods left to right while binary discards half the shelf per check.
-image: /sims/search-race/search-race.png
-og:image: /sims/search-race/search-race.png
-twitter:image: /sims/search-race/search-race.png
+image: sims/search-race/search-race.png
+og:image: sims/search-race/search-race.png
+twitter:image: sims/search-race/search-race.png
 social:
    cards: false
 quality_score: 93

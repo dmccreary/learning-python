@@ -1,9 +1,9 @@
 ---
 title: List Index Explorer
 description: Click append, insert, and pop and watch a list of colored boxes reshape in place - indices renumber live, and a String Test shows the TypeError strings give instead.
-image: /sims/list-index-explorer/list-index-explorer.png
-og:image: /sims/list-index-explorer/list-index-explorer.png
-twitter:image: /sims/list-index-explorer/list-index-explorer.png
+image: sims/list-index-explorer/list-index-explorer.png
+og:image: sims/list-index-explorer/list-index-explorer.png
+twitter:image: sims/list-index-explorer/list-index-explorer.png
 social:
    cards: false
 quality_score: 93

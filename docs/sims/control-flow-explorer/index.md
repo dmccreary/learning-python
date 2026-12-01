@@ -1,9 +1,9 @@
 ---
 title: Control Flow Explorer
 description: Move a score slider and watch exactly one path through an if/elif/else flowchart light up while skipped conditions are marked never checked.
-image: /sims/control-flow-explorer/control-flow-explorer.png
-og:image: /sims/control-flow-explorer/control-flow-explorer.png
-twitter:image: /sims/control-flow-explorer/control-flow-explorer.png
+image: sims/control-flow-explorer/control-flow-explorer.png
+og:image: sims/control-flow-explorer/control-flow-explorer.png
+twitter:image: sims/control-flow-explorer/control-flow-explorer.png
 social:
    cards: false
 quality_score: 93

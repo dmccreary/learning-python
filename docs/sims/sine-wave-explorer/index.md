@@ -1,9 +1,9 @@
 ---
 title: Sine Wave Explorer
 description: Drag amplitude, frequency, and phase sliders and watch y = A*sin(f*x + p) re-plot instantly, with a live equation and a plain sin(x) reference curve.
-image: /sims/sine-wave-explorer/sine-wave-explorer.png
-og:image: /sims/sine-wave-explorer/sine-wave-explorer.png
-twitter:image: /sims/sine-wave-explorer/sine-wave-explorer.png
+image: sims/sine-wave-explorer/sine-wave-explorer.png
+og:image: sims/sine-wave-explorer/sine-wave-explorer.png
+twitter:image: sims/sine-wave-explorer/sine-wave-explorer.png
 social:
    cards: false
 quality_score: 95

@@ -1,9 +1,9 @@
 ---
 title: Modulo Clock
 description: See the remainder as wrap-around counting on a circular dial and as dots grouped into equal rows with leftovers highlighted.
-image: /sims/modulo-clock/modulo-clock.png
-og:image: /sims/modulo-clock/modulo-clock.png
-twitter:image: /sims/modulo-clock/modulo-clock.png
+image: sims/modulo-clock/modulo-clock.png
+og:image: sims/modulo-clock/modulo-clock.png
+twitter:image: sims/modulo-clock/modulo-clock.png
 social:
    cards: false
 quality_score: 93

@@ -1,9 +1,9 @@
 ---
 title: Range Explorer
 description: Adjust start, stop, and step sliders and instantly see which numbers range() generates on a number line, with the stop value shown as never included.
-image: /sims/range-explorer/range-explorer.png
-og:image: /sims/range-explorer/range-explorer.png
-twitter:image: /sims/range-explorer/range-explorer.png
+image: sims/range-explorer/range-explorer.png
+og:image: sims/range-explorer/range-explorer.png
+twitter:image: sims/range-explorer/range-explorer.png
 social:
    cards: false
 quality_score: 93

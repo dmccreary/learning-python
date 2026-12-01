@@ -1,9 +1,9 @@
 ---
 title: Dice Roll Histogram
 description: Roll a die 1, 100, or 1000 times and watch the bar chart flatten toward uniform - then switch to two dice and discover the triangle around 7.
-image: /sims/dice-roll-histogram/dice-roll-histogram.png
-og:image: /sims/dice-roll-histogram/dice-roll-histogram.png
-twitter:image: /sims/dice-roll-histogram/dice-roll-histogram.png
+image: sims/dice-roll-histogram/dice-roll-histogram.png
+og:image: sims/dice-roll-histogram/dice-roll-histogram.png
+twitter:image: sims/dice-roll-histogram/dice-roll-histogram.png
 social:
    cards: false
 quality_score: 95
